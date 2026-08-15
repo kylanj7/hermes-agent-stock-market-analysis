@@ -1,0 +1,23 @@
+{
+  "ticker": "SMCI",
+  "input_size": 8,
+  "hidden_size": 128,
+  "num_layers": 2,
+  "seq_length": 30,
+  "horizon": 5,
+  "feature_names": [
+    "Return_1",
+    "Return_5",
+    "Return_20",
+    "Vol_Ratio",
+    "Price_vs_MA20",
+    "Price_vs_MA60",
+    "HL_Range_Ratio",
+    "Volume_Ratio"
+  ],
+  "dir_acc": 52.53164556962025,
+  "corr": -0.16723671769510093,
+  "best_val_loss": 0.01325921849347651,
+  "trained_at": "2026-08-13T07:43:25.431075",
+  "has_bfqr": true
+}

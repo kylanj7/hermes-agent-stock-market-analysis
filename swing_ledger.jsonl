@@ -1,0 +1,50 @@
+{
+  "ticker": "AAPL",
+  "price": 305.93,
+  "sma50": 309.1908,
+  "sma200": 280.4836,
+  "avg_vol_50d": 58880238,
+  "latest_vol": 26072932,
+  "signal": "Hold",
+  "sentiment": "↔"
+}
+{
+  "ticker": "MSFT",
+  "price": 495.4,
+  "sma50": 412.7756,
+  "sma200": 432.4805,
+  "avg_vol_50d": 41289144,
+  "latest_vol": 14356176,
+  "signal": "Hold",
+  "sentiment": "↔"
+}
+{
+  "ticker": "GOOGL",
+  "price": 345.9,
+  "sma50": 353.8944,
+  "sma200": 331.3754,
+  "avg_vol_50d": 33590090,
+  "latest_vol": 16891717,
+  "signal": "Hold",
+  "sentiment": "↔"
+}
+{
+  "ticker": "META",
+  "price": 589.85,
+  "sma50": 597.1338,
+  "sma200": 627.6344,
+  "avg_vol_50d": 18691664,
+  "latest_vol": 8412405,
+  "signal": "Hold",
+  "sentiment": "↔"
+}
+{
+  "ticker": "AMZN",
+  "price": 262.65,
+  "sma50": 248.1666,
+  "sma200": 237.7025,
+  "avg_vol_50d": 52629770,
+  "latest_vol": 25946149,
+  "signal": "Hold",
+  "sentiment": "↔"
+}

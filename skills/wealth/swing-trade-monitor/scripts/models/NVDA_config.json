@@ -1,0 +1,23 @@
+{
+  "ticker": "NVDA",
+  "input_size": 8,
+  "hidden_size": 128,
+  "num_layers": 2,
+  "seq_length": 30,
+  "horizon": 5,
+  "feature_names": [
+    "Return_1",
+    "Return_5",
+    "Return_20",
+    "Vol_Ratio",
+    "Price_vs_MA20",
+    "Price_vs_MA60",
+    "HL_Range_Ratio",
+    "Volume_Ratio"
+  ],
+  "dir_acc": 53.79746835443038,
+  "corr": -0.018264640544934565,
+  "best_val_loss": 0.00369312921538949,
+  "trained_at": "2026-08-13T07:41:22.180807",
+  "has_bfqr": true
+}
